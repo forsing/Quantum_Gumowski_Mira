@@ -3555,9 +3555,9 @@ def main():
 
 
     FILES = (
-        Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99.csv"),
-        Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_2990.csv"),
-        Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_plus_1746.csv"),
+        Path("/data/loto7_4736_k99.csv"),
+        Path("/data/loto7_4736_k99_loto_2990.csv"),
+        Path("/data/loto7_4736_k99_loto_plus_1746.csv"),
     )
 
 
@@ -3658,17 +3658,17 @@ Qiskit 10 Qubits | Dynamic Phase Ring | Exact MAP
 loto7_4736_k99.csv
 VALIDACIJA | NLL 16.54663219
 TEST       | NLL 16.54648056
-NEXT       | 01 05 22 24 26 29 31
+NEXT       | 01 x 22 y 26 z 31
 
 loto7_4736_k99_loto_2990.csv
 VALIDACIJA | NLL 16.54826614
 TEST       | NLL 16.54854688
-NEXT       | 01 03 06 10 12 19 27
+NEXT       | 01 x 06 y 12 z 27
 
 loto7_4736_k99_loto_plus_1746.csv
 VALIDACIJA | NLL 16.54547502
 TEST       | NLL 16.54825802
-NEXT       | 01 06 14 22 26 29 39
+NEXT       | 01 x 14 y 26 z 39
 
 ==================================================================
 """
